@@ -1,0 +1,30 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f2f4f8; }
+header { background: #1f3a5f; color: white; text-align: center; padding: 12px; }
+h1 { margin: 0; font-size: 22px; }
+
+.container { display: flex; gap: 20px; padding: 20px; flex-wrap: wrap; }
+
+form { background: white; padding: 18px; border-radius: 8px; width: 300px; box-shadow: 0 1px 4px #0003; }
+form h2 { margin-top: 0; }
+label { display: block; margin-top: 10px; font-size: 14px; }
+input, select, textarea { width: 100%; padding: 7px; margin-top: 4px; border: 1px solid #bbb; border-radius: 4px; }
+
+button { padding: 8px 16px; margin-top: 12px; border: none; border-radius: 4px; background: #1f3a5f; color: white; cursor: pointer; }
+button.grey { background: #777; }
+button.del { background: #c0392b; padding: 5px 10px; margin: 0; }
+button.edit { background: #2e86c1; padding: 5px 10px; margin: 0; }
+
+#message { margin: 8px 0 0; font-size: 14px; min-height: 18px; }
+.error { color: #c0392b; }
+.success { color: #1e8449; }
+
+.list { flex: 1; min-width: 400px; background: white; padding: 18px; border-radius: 8px; box-shadow: 0 1px 4px #0003; overflow-x: auto; }
+.list input { margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { background: #1f3a5f; color: white; text-align: left; padding: 8px; }
+td { padding: 8px; border-bottom: 1px solid #ddd; }
+
+.Lost { color: #c0392b; font-weight: bold; }
+.Found { color: #1e8449; font-weight: bold; }
+.Returned { color: #7f8c8d; font-weight: bold; }

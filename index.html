@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>College Lost &amp; Found System</h1></header>
+ 
+  <div class="container">
+    <!-- FORM -->
+    <form id="itemForm" novalidate>
+      <h2 id="formTitle">Add Item</h2>
+      <input type="hidden" id="itemId">
+ 
+      <label>Item Name *</label>
+      <input type="text" id="item_name" maxlength="60">
+ 
+      <label>Category *</label>
+      <select id="category">
+        <option value="">-- Select --</option>
+        <option>Electronics</option><option>Books/Notes</option><option>ID/Cards</option>
+        <option>Clothing</option><option>Accessories</option><option>Keys</option>
+        <option>Bags</option><option>Other</option>
+      </select>
+ 
+      <label>Status *</label>
+      <select id="status">
+        <option value="Lost">Lost</option>
+        <option value="Found">Found</option>
+        <option value="Returned">Returned</option>
+      </select>
+ 
+      <label>Location *</label>
+      <input type="text" id="location" maxlength="80">
+ 
+      <label>Date *</label>
+      <input type="date" id="date">
+ 
+      <label>Reporter Name *</label>
+      <input type="text" id="reporter_name" maxlength="50">
+ 
+      <label>Contact (10 digits) *</label>
+      <input type="text" id="contact" maxlength="10">
+ 
+      <label>Description</label>
+      <textarea id="description" rows="3" maxlength="300"></textarea>
+ 
+      <p id="message"></p>
+ 
+      <button type="submit" id="saveBtn">Add</button>
+      <button type="button" id="clearBtn" class="grey">Clear</button>
+    </form>
+ 
+    <!-- TABLE -->
+    <div class="list">
+      <input type="text" id="search" placeholder="Search by item, location or category...">
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Category</th><th>Status</th><th>Location</th>
+              <th>Date</th><th>Reporter</th><th>Contact</th><th>Action</th></tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
